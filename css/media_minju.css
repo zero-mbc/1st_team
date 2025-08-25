@@ -1,0 +1,541 @@
+@charset "utf-8";
+
+/* pc */
+@media(max-width:1850px) {
+
+}
+
+@media(max-width:1640px) {
+    .menu>div>span {
+        display: block;
+        height: 50px;
+        font-family: "Cormorant Garamond", serif;
+        font-weight: 800;
+        text-align: center;
+        font-size: 14px;
+        /* line-height: 500%; */
+    }
+
+    .menu>div:hover>p {
+        display: block;
+        position: absolute;
+        top: 43%;
+        left: 32%;
+        font-size: 35px;
+        font-family: "Cormorant Garamond", serif;
+    }
+}
+
+@media(max-width:1550px) {}
+
+@media(max-width:1400px) {
+    .menu>div>span {
+        display: block;
+        height: 50px;
+        font-family: "Cormorant Garamond", serif;
+        font-weight: 800;
+        text-align: center;
+        font-size: 14px;
+        /* line-height: 500%; */
+    }
+
+    .menu>div:hover>p {
+        display: block;
+        position: absolute;
+        top: 43%;
+        left: 30%;
+        font-size: 35px;
+        font-family: "Cormorant Garamond", serif;
+    }
+}
+
+
+@media(max-width:1280px) {
+    .header > .avata_wrapper{
+    position: absolute;
+    top: 14%;
+    left: 42%;
+}
+}
+
+@media(max-width:1250px) {
+    .menu>div>span {
+        display: block;
+        height: 50px;
+        font-family: "Cormorant Garamond", serif;
+        font-weight: 800;
+        text-align: center;
+        font-size: 14px;
+        /* line-height: 500%; */
+    }
+
+    .menu>div:hover>p {
+        display: block;
+        position: absolute;
+        top: 43%;
+        left: 26.5%;
+        font-size: 35px;
+        font-family: "Cormorant Garamond", serif;
+    }
+}
+
+@media(max-width:1150px) {
+    
+.footer {
+    height: 80px;
+}
+    .menu>div>span {
+        display: block;
+        height: 50px;
+        font-family: "Cormorant Garamond", serif;
+        font-weight: 800;
+        text-align: center;
+        font-size: 14px;
+        /* line-height: 500%; */
+    }
+
+    .menu>div:hover>p {
+        display: block;
+        position: absolute;
+        top: 40%;
+        left: 25.5%;
+        font-size: 34px;
+        font-family: "Cormorant Garamond", serif;
+    }
+}
+
+@media(max-width:1100px) {
+    
+   .footer {
+    height: 100px;
+    }
+    .footer > .s_mlogo > a > img{
+    width: 12%;
+    height: auto;
+    position: absolute;
+    top: 11%;
+    left: 43.9%;
+    }
+    .menu>div>span {
+        display: block;
+        height: 50px;
+        font-family: "Cormorant Garamond", serif;
+        font-weight: 800;
+        text-align: center;
+        font-size: 14px;
+        /* line-height: 500%; */
+    }
+    .menu>div:hover>p {
+        display: block;
+        position: absolute;
+        top: 40%;
+        left: 26%;
+        font-size: 33px;
+        font-family: "Cormorant Garamond", serif;
+    }
+    .header {
+        width: 100%;
+        height: 100vh;
+        background-image: radial-gradient(circle, #ffffff 0%, #fff 30%, #d6dcea 100%);
+        position: relative;
+    }
+    .header>.avata_section>.items>.item8 {
+        position: absolute;
+        top: 40%;
+        right: 12%;
+    }
+}
+
+@media(max-width:1024px) {
+    .header > .avata_wrapper{
+    position: absolute;
+    top: 14%;
+    left: 41%;
+    }
+    .header>.avata_section>.items>.item1,
+    .header>.avata_section>.items>.item8,
+    .header>.avata_section>.items>.item7 {
+        display: none;
+    }
+    .header>.avata_section>.items>.item2 {
+        position: absolute;
+        bottom: 55%;
+        right: 4%;
+    }
+
+    .header>.avata_section>.items>.item3 {
+        position: absolute;
+        bottom: 14%;
+        right: 4%;
+    }
+
+    .header>.avata_section>.items>.item4 {
+        position: absolute;
+        bottom: 28%;
+        left: 5%;
+    }
+
+    .header>.avata_section>.items>.item5 {
+        position: absolute;
+        top: 3%;
+        right: 18%;
+    }
+
+    .header>.avata_section>.items>.item6 {
+        position: absolute;
+        top: 22%;
+        left: 13%;
+    }
+
+    .header>.avata_section>.items>.item9 {
+        position: absolute;
+        bottom: 5%;
+        left: 25%;
+    }
+    .menu>div>span {
+        display: block;
+        height: 50px;
+        font-family: "Cormorant Garamond", serif;
+        font-weight: 800;
+        text-align: center;
+        font-size: 13px;
+    }
+    .menu>div:hover>p {
+        display: block;
+        position: absolute;
+        top: 40%;
+        left: 29%;
+        font-size: 27px;
+        font-family: "Cormorant Garamond", serif;
+    }
+    .footer {
+    height: 80px;
+    }
+}
+
+@media(max-width:990px) {
+    .header > .avata_wrapper{
+    position: absolute;
+    top: 14%;
+    left: 40%;
+    }
+    .footer {
+    height: 80px;
+    }
+    .footer>.s_mlogo>a>img {
+        width: 12%;
+        height: auto;
+        position: absolute;
+        top: 10%;
+        left: 44%;
+    }
+}
+
+@media(max-width:930px) {
+    .header > .avata_wrapper{
+    position: absolute;
+    top: 14%;
+    left: 38%;
+    }
+    .header>.banner>.nav {
+        width: 250px;
+        height: 450px;
+    }
+    .header>.banner>.nav>ul>li a {
+        font-size: 24px;
+        padding-left: 2px;
+    }
+    .menu>div>span {
+        display: block;
+        height: 50px;
+        font-family: "Cormorant Garamond", serif;
+        font-weight: 800;
+        text-align: center;
+        font-size: 13px;
+    }
+    .menu>div:hover>p {
+        display: block;
+        position: absolute;
+        top: 40%;
+        left: 27%;
+        font-size: 26px;
+        font-family: "Cormorant Garamond", serif;
+    }
+     .footer {
+        height: 80px;
+    }
+    .footer>.s_mlogo>a>img {
+        width: 13.5%;
+        height: auto;
+        position: absolute;
+        top: 10%;
+        left: 43%;
+    }
+}
+
+/* 테블릿 */
+@media(max-width:768px) {
+   .header > .avata_wrapper{
+    position: absolute;
+    top: 14%;
+    left: 36%;
+    }
+    .menu>.box {
+        width: 50%;
+    }
+    .header>.banner>.nav {
+        width: 200px;
+        height: 400px;
+    }
+    .header>.banner>.nav>ul>li a {
+        font-size: 20px;
+        padding-left: 2px;
+    }
+    .header>.avata_section>.items>img {
+        width: 17%;
+        height: auto;
+    }
+    .menu>div>span {
+        font-size: 16px;
+        padding-top: 10px;
+        /* line-height: 500%; */
+    }
+    .menu>div:hover>p {
+        position: absolute;
+        top: 40%;
+        left: 28%;
+        font-size: 40px;
+    }
+     .footer {
+    height: 70px;
+    }
+    .footer>.s_mlogo>a>img {
+        width: 15%;
+        height: auto;
+        position: absolute;
+        top: 11%;
+        left: 42%;
+    }
+}
+
+/* 핸드폰 */
+@media(max-width:660px){
+    .header>.banner>.nav {
+        width: 200px;
+        height: 400px;
+        background-color: rgba(0, 0, 0, 0);
+    }
+    .header>.banner>.nav>ul>li a {
+        font-size: 18px;
+        padding-left: 0px;
+        color: #808083;
+    }
+    .header > .avata_wrapper{
+    position: absolute;
+    top: 14%;
+    left: 32%;
+    }
+    .header>.avata_section>.items>.item1,
+    .header>.avata_section>.items>.item2,
+    .header>.avata_section>.items>.item3,
+    .header>.avata_section>.items>.item4,
+    .header>.avata_section>.items>.item5,
+    .header>.avata_section>.items>.item6,
+    .header>.avata_section>.items>.item7,
+    .header>.avata_section>.items>.item8,
+    .header>.avata_section>.items>.item9 {
+        display: none;
+    }
+    .menu>div>span {
+        font-size: 16px;
+        padding-top: 10px;
+        /* line-height: 500%; */
+    }
+    .menu>div:hover>p {
+        position: absolute;
+        top: 40%;
+        left: 28%;
+        font-size: 36px;
+    }
+     .footer {
+    height: 70px;
+    }
+    .footer>.s_mlogo>a>img {
+        width: 17%;
+        height: auto;
+        position: absolute;
+        top: 11%;
+        left: 41%;
+    }
+}
+@media(max-width:600px) {
+    .header>.banner>.nav {
+        width: 160px;
+        height: 330px;
+    }
+    .header>.banner>.nav>ul>li a {
+        font-size: 15px;
+        padding-left: 0px;
+    }
+    .header > .avata_wrapper{
+    position: absolute;
+    top: 14%;
+    left: 32%;
+    }
+    .header>.avata_section>.items>img {
+        width: 15%;
+        height: auto;
+    }
+    .header>.avata_section>.items>.item4 {
+        position: absolute;
+        bottom: 30%;
+        left: 10%;
+    }
+    .header>.avata_section>.items>.item5 {
+        position: absolute;
+        top: 7%;
+        right: 20%;
+    }
+    .menu>div>span {
+        font-size: 16px;
+        padding-top: 10px;
+        /* line-height: 500%; */
+    }
+    .menu>div:hover>p {
+        position: absolute;
+        top: 40%;
+        left: 28%;
+        font-size: 33px;
+    }
+    .footer>.s_mlogo>a>img {
+        width: 18%;
+        height: auto;
+        position: absolute;
+        top: 11%;
+        left: 40.5%;
+    }
+}
+@media(max-width:540px){
+    .header > .avata_wrapper{
+    position: absolute;
+    top: 14%;
+    left: 29%;
+    }
+}
+
+@media(max-width:485px) {
+    .header > .avata_wrapper{
+    position: absolute;
+    top: 14%;
+    left: 27%;
+    }
+    .header>.avata_section>.items>img {
+        width: 13%;
+        height: auto;
+    }
+    .menu>div>span {
+        font-size: 14px;
+        padding-top: 10px;
+        /* line-height: 500%; */
+    }
+    .menu>div:hover>p {
+        position: absolute;
+        top: 40%;
+        left: 26%;
+        font-size: 28px;
+    }
+    .footer {
+    height: 60px;
+    }
+    .footer>.s_mlogo>a>img {
+        width: 21%;
+        height: auto;
+        position: absolute;
+        top: 11%;
+        left: 38.8%;
+    }
+}
+
+@media(max-width:400px) {
+    
+    .header>.banner>.nav>ul>li a {
+        font-size: 12px;
+        padding-left: 0px;
+    }
+    .menu>div>span {
+        font-size: 12px;
+        padding-top: 10px;
+        /* line-height: 500%; */
+    }
+    .menu>div:hover>p {
+        position: absolute;
+        top: 40%;
+        left: 25%;
+        font-size: 22px;
+    }
+    .header > .avata_wrapper{
+    position: absolute;
+    top: 14%;
+    left: 23%;
+    }
+    .header>.avata_section>.items>img {
+        width: 13%;
+        height: auto;
+    }
+    .header>.avata_section>.items>.item2 {
+        position: absolute;
+        bottom: 60%;
+        right: 1%;
+    }
+    .header>.avata_section>.items>.item3 {
+        position: absolute;
+        bottom: 10%;
+        right: 6%;
+    }
+    .footer {
+    height: 40px;
+    }
+    .footer>.s_mlogo>a>img {
+        width: 23%;
+        height: auto;
+        position: absolute;
+        top: 0%;
+        left: 37.5%;
+    }
+}
+@media(max-width:350px){
+    .header > .avata_wrapper{
+    position: absolute;
+    top: 14%;
+    left: 20%;
+    }
+}
+
+@media(max-width:320px) {
+   .header > .avata_wrapper{
+    position: absolute;
+    top: 14%;
+    left: 19%;
+    }
+    .menu>div>span {
+        font-size: 11px;
+        padding-top: 10px;
+        /* line-height: 500%; */
+    }
+    .menu>div:hover>p {
+        position: absolute;
+        top: 40%;
+        left: 21%;
+        font-size: 20px;
+    }
+     .footer {
+    height: 30px;
+    }
+    .footer>.s_mlogo>a>img {
+        width: 25%;
+        height: auto;
+        position: absolute;
+        top: 11%;
+        left: 37%;
+    }
+}
